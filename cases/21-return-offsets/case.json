@@ -1,0 +1,9 @@
+{
+  "id": "21-return-offsets",
+  "group": "control",
+  "tool": "flyway",
+  "mode": "service",
+  "model": "model",
+  "aligned": true,
+  "check": "return-offsets"
+}

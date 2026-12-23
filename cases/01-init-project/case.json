@@ -1,0 +1,10 @@
+{
+  "id": "01-init-project",
+  "group": "init",
+  "tool": "liquibase",
+  "mode": "initial",
+  "model": "model",
+  "output": "migrations/init-project.yaml",
+  "selected": "*",
+  "entities": "*"
+}

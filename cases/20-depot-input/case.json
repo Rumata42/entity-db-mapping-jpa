@@ -1,0 +1,9 @@
+{
+  "id": "20-depot-input",
+  "group": "control",
+  "tool": "liquibase",
+  "mode": "service",
+  "model": "model",
+  "aligned": true,
+  "check": "depot-input"
+}

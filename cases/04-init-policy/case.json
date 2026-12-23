@@ -1,0 +1,15 @@
+{
+  "id": "04-init-policy",
+  "group": "init",
+  "tool": "flyway",
+  "mode": "initial",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "WARRANTY_POLICY",
+    "WARRANTY_TIER"
+  ],
+  "entities": [
+    "WarrantyPolicy"
+  ]
+}

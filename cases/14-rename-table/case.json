@@ -1,0 +1,23 @@
+{
+  "id": "14-rename-table",
+  "group": "data",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "INSPECTION_RECORD"
+  ],
+  "entities": [
+    "AssetInspection"
+  ],
+  "removed": [
+    "ASSET_INSPECTION"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ASSET_ID, INSPECTION_NUMBER, PASSED FROM ASSET_INSPECTION",
+      "after": "SELECT ASSET_ID, INSPECTION_NUMBER, PASSED FROM INSPECTION_RECORD"
+    }
+  ]
+}

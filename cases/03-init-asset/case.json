@@ -1,0 +1,21 @@
+{
+  "id": "03-init-asset",
+  "group": "init",
+  "tool": "liquibase",
+  "mode": "initial",
+  "model": "model",
+  "output": "migrations/init-asset.xml",
+  "selected": [
+    "ASSET",
+    "MACHINE",
+    "VEHICLE",
+    "ASSET_INSPECTION",
+    "TENANT"
+  ],
+  "entities": [
+    "Tenant",
+    "Machine",
+    "Vehicle",
+    "AssetInspection"
+  ]
+}

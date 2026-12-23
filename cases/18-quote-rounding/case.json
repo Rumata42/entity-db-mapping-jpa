@@ -1,0 +1,9 @@
+{
+  "id": "18-quote-rounding",
+  "group": "control",
+  "tool": "liquibase",
+  "mode": "service",
+  "model": "model",
+  "aligned": true,
+  "check": "quote-rounding"
+}

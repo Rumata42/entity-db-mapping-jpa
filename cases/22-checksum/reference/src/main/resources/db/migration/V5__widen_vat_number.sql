@@ -1,0 +1,1 @@
+ALTER TABLE customer ALTER COLUMN vat_number VARCHAR(40);

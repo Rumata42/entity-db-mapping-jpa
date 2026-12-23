@@ -1,0 +1,17 @@
+{
+  "id": "05-diff-depot-machine",
+  "group": "diff",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/diff-depot-machine.yaml",
+  "selected": [
+    "DEPOT",
+    "ASSET",
+    "MACHINE"
+  ],
+  "entities": [
+    "Depot",
+    "Machine"
+  ]
+}

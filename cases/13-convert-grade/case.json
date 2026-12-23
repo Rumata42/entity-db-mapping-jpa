@@ -1,0 +1,23 @@
+{
+  "id": "13-convert-grade",
+  "group": "data",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/convert-grade.yaml",
+  "selected": [
+    "ASSET_INSPECTION"
+  ],
+  "entities": [
+    "AssetInspection"
+  ],
+  "changed": [
+    "ASSET_INSPECTION.GRADE"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ASSET_ID, INSPECTION_NUMBER, CASE GRADE WHEN 'A' THEN 1 WHEN 'B' THEN 2 ELSE 3 END FROM ASSET_INSPECTION",
+      "after": "SELECT ASSET_ID, INSPECTION_NUMBER, GRADE FROM ASSET_INSPECTION"
+    }
+  ]
+}

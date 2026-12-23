@@ -1,0 +1,1 @@
+ALTER TABLE depot ADD COLUMN phone_number VARCHAR(32);

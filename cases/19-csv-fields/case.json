@@ -1,0 +1,9 @@
+{
+  "id": "19-csv-fields",
+  "group": "control",
+  "tool": "flyway",
+  "mode": "service",
+  "model": "model",
+  "aligned": true,
+  "check": "csv-fields"
+}

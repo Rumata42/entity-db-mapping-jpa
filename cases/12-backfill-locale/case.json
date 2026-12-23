@@ -1,0 +1,23 @@
+{
+  "id": "12-backfill-locale",
+  "group": "data",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "CUSTOMER"
+  ],
+  "entities": [
+    "Customer"
+  ],
+  "changed": [
+    "CUSTOMER.PREFERRED_LOCALE"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ID, COALESCE(PREFERRED_LOCALE, 'en-GB') FROM CUSTOMER",
+      "after": "SELECT ID, PREFERRED_LOCALE FROM CUSTOMER"
+    }
+  ]
+}

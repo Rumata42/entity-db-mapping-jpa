@@ -1,0 +1,10 @@
+{
+  "id": "02-init-project-flyway",
+  "group": "init",
+  "tool": "flyway",
+  "mode": "initial",
+  "model": "model",
+  "output": null,
+  "selected": "*",
+  "entities": "*"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "10-rename-column",
+  "group": "data",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/rename-column.yaml",
+  "selected": [
+    "CUSTOMER"
+  ],
+  "entities": [
+    "Customer"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ID, CONTACT_EMAIL FROM CUSTOMER",
+      "after": "SELECT ID, BILLING_EMAIL FROM CUSTOMER"
+    }
+  ]
+}

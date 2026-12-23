@@ -1,0 +1,20 @@
+{
+  "id": "16-ambiguous-rename",
+  "group": "hard",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "HIRE_ORDER"
+  ],
+  "entities": [
+    "HireOrder"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ID, PICKUP_NOTE, RETURN_NOTE, CAST(NULL AS VARCHAR) FROM HIRE_ORDER",
+      "after": "SELECT ID, COLLECTION_INSTRUCTIONS, DROPOFF_INSTRUCTIONS, DISPATCH_COMMENT FROM HIRE_ORDER"
+    }
+  ]
+}

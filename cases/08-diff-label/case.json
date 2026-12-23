@@ -1,0 +1,17 @@
+{
+  "id": "08-diff-label",
+  "group": "diff",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/diff-label.xml",
+  "selected": [
+    "CUSTOMER",
+    "LABEL",
+    "CUSTOMER_LABEL"
+  ],
+  "entities": [
+    "Customer",
+    "Label"
+  ]
+}

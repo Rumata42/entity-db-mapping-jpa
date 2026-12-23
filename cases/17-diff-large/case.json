@@ -1,0 +1,10 @@
+{
+  "id": "17-diff-large",
+  "group": "hard",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "large",
+  "output": null,
+  "selected": "*",
+  "entities": "*"
+}

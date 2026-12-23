@@ -1,0 +1,13 @@
+{
+  "id": "24-validate-mapping",
+  "group": "control",
+  "tool": "liquibase",
+  "mode": "repair",
+  "model": "model",
+  "aligned": true,
+  "selected": "*",
+  "entities": [
+    "Customer",
+    "Machine"
+  ]
+}

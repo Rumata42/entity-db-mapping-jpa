@@ -1,0 +1,11 @@
+{
+  "id": "09-diff-project",
+  "group": "diff",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/diff-project.yaml",
+  "selected": "*",
+  "entities": "*",
+  "scoped": false
+}

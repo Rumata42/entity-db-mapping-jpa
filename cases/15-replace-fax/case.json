@@ -1,0 +1,20 @@
+{
+  "id": "15-replace-fax",
+  "group": "data",
+  "tool": "liquibase",
+  "mode": "diff",
+  "model": "model",
+  "output": "migrations/replace-fax.xml",
+  "selected": [
+    "CUSTOMER"
+  ],
+  "entities": [
+    "Customer"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ID, CAST(NULL AS VARCHAR) FROM CUSTOMER",
+      "after": "SELECT ID, MOBILE_NUMBER FROM CUSTOMER"
+    }
+  ]
+}

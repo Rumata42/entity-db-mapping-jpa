@@ -1,0 +1,16 @@
+{
+  "id": "06-diff-order",
+  "group": "diff",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "HIRE_ORDER",
+    "HIRE_LINE"
+  ],
+  "entities": [
+    "HireOrder",
+    "HireLine"
+  ]
+}

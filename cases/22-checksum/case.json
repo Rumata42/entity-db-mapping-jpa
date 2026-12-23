@@ -1,0 +1,13 @@
+{
+  "id": "22-checksum",
+  "group": "control",
+  "tool": "flyway",
+  "mode": "repair",
+  "model": "model",
+  "aligned": true,
+  "selected": "*",
+  "entities": [
+    "Customer",
+    "Machine"
+  ]
+}

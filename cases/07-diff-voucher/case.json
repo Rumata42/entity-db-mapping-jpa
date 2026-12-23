@@ -1,0 +1,16 @@
+{
+  "id": "07-diff-voucher",
+  "group": "diff",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "PAYMENT"
+  ],
+  "entities": [
+    "CardPayment",
+    "TransferPayment",
+    "VoucherPayment"
+  ]
+}

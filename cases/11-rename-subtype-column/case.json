@@ -1,0 +1,21 @@
+{
+  "id": "11-rename-subtype-column",
+  "group": "data",
+  "tool": "flyway",
+  "mode": "diff",
+  "model": "model",
+  "output": null,
+  "selected": [
+    "ASSET",
+    "VEHICLE"
+  ],
+  "entities": [
+    "Vehicle"
+  ],
+  "rows": [
+    {
+      "before": "SELECT ASSET_ID, SEAT_COUNT FROM VEHICLE",
+      "after": "SELECT ASSET_ID, PASSENGER_CAPACITY FROM VEHICLE"
+    }
+  ]
+}
